@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тетрадь бюджета — учёт расходов и доходов на Android</title>
+<meta name="description" content="Сколько можно потратить сегодня? Ведите личный бюджет, планируйте платежи и копите на цели без регистрации и подключения банка. Скачать в RuStore.">
+<meta name="theme-color" content="#10382f">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<main><div class="top">
+<header class="wrap"><a class="brand" href="./"><img src="img/icon.png" width="44" height="44" alt="">Тетрадь бюджета</a>
+<nav><a href="#screens">Возможности</a><a href="#demo">Расчёт на день</a><a href="#faq">Вопросы</a></nav>
+<a class="small" href="https://www.rustore.ru/catalog/app/com.budgetnotebook.app">RuStore ↗</a></header>
+
+<section class="hero wrap">
+<div class="intro">
+<p class="label">Личный бюджет для Android</p>
+<h1>Сколько можно<br> потратить<br> <em>сегодня?<svg viewBox="0 0 360 25" aria-hidden="true"><path d="M4 20Q148 -7 355 12Q163 4 41 23" fill="currentColor"/></svg></em></h1>
+<p class="lead">Отложите деньги на важные платежи. Тетрадь покажет, сколько остаётся на каждый день до зарплаты.</p>
+<div class="actions"><a class="cta" href="https://www.rustore.ru/catalog/app/com.budgetnotebook.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Скачать в RuStore</a><a href="#demo">Попробовать расчёт ↓</a></div>
+<p class="note">Android 7+　·　Без рекламы и регистрации</p>
+</div>
+<div class="art"><div class="orbit"></div><div class="phone"><img src="img/ui-journal.png" width="1080" height="2137" alt="Журнал расходов в Тетради бюджета. Доступно сегодня 1 239 рублей"></div>
+<span class="star" aria-hidden="true">✦</span><span class="star second" aria-hidden="true">✦</span>
+<div class="float" aria-hidden="true"><span>Доступно сегодня</span><strong>1 239 ₽</strong></div></div>
+</section>
+</div>
+<section class="wrap block" id="screens">
+<div class="center"><p class="label">Внутри приложения</p><h2>От покупки до <em>большой цели</em></h2></div>
+<div class="gallery">
+<div class="stage"><div class="phone"><img id="screen" src="img/ui-prev.png" width="1080" height="2316" alt="Расходы по категориям"></div></div>
+<div id="choices">
+<button data-img="prev" aria-pressed="true">Куда уходят деньги?<span>Сравните траты по категориям. Красная отметка подскажет, где вы вышли за лимит.</span></button>
+<button data-img="total" aria-pressed="false">Быстрая запись<span>Кофе за 240 ₽ и десерт за 180 ₽. Сложите суммы прямо при вводе расхода.</span></button>
+<button data-img="split" aria-pressed="false">Карта и наличные<span>Оплатили часть покупки наличными? Разделите сумму между двумя счетами в одной записи.</span></button>
+<button data-img="goals" aria-pressed="false">Копилка для каждой цели<span>Задайте сумму на отпуск или новый ноутбук. Обновляйте накопления и следите за прогрессом.</span></button>
+<button data-img="bills" aria-pressed="false">Регулярные платежи<span>Соберите даты оплаты аренды, интернета и подписок в одном списке. Включите напоминания.</span></button>
+<button data-img="curve" aria-pressed="false">Итог месяца<span>Посмотрите на графике, как менялась разница между доходами и расходами день за днём.</span></button>
+</div></div>
+</section>
+<section id="demo"><div class="wrap block calc">
+<div><p class="label">Попробуйте сами</p><h2>Ваш бюджет<br><em>на день</em></h2><p>Передвигайте ползунки, чтобы увидеть, как меняется сумма на день. Все вычисления остаются в браузере.</p>
+<p class="fine">Упрощённый пример без месячного лимита и сегодняшних трат. Из остатка вычитаем резерв и платежи, затем делим на число дней до зарплаты.</p></div>
+<div class="sheet">
+<label>Деньги на счетах <output for="money"></output><input id="money" type="range" min="0" max="150000" step="500" value="32500"></label>
+<label>Обязательные платежи <output for="bills"></output><input id="bills" type="range" min="0" max="60000" step="500" value="3500"></label>
+<label>Резерв <output for="reserve"></output><input id="reserve" type="range" min="0" max="50000" step="500" value="5000"></label>
+<label>Дней до зарплаты <output for="days"></output><input id="days" type="range" min="1" max="31" value="12"></label>
+<div class="result" aria-live="polite"><span>На сегодня</span><b id="sum">2 000 ₽</b></div>
+</div></div></section>
+<section class="wrap block" id="faq"><p class="label">Вопросы и ответы</p><h2>Перед установкой</h2>
+<details><summary>Нужно ли подключать банк?</summary>Нет. Вы сами вносите доходы и расходы. Регистрация и доступ к банковскому счёту не требуются.</details>
+<details><summary>Где хранятся записи?</summary>На вашем устройстве. Для защиты от посторонних можно установить ПИН-код. Перед сменой телефона или удалением приложения сохраните резервную копию вне приложения.</details>
+<details><summary>Как перенести данные на новый телефон?</summary>В настройках выберите экспорт резервной копии. Перенесите ZIP-файл на новый телефон и импортируйте его в настройках Тетради.</details>
+<details><summary>Что доступно бесплатно?</summary>Учёт доходов и расходов, цели накоплений, ручное резервное копирование и экспорт в CSV. В Pro есть прогноз остатка, сравнение месяцев и автоматические резервные копии.</details>
+<details><summary>Pro — это подписка?</summary>Нет, Pro покупается один раз через RuStore. Пробный период на 7 дней можно включить по желанию. Автоматического списания после него нет.</details>
+</section>
+</main>
+<footer><div class="wrap"><h2>Начните с <em>первой записи</em></h2><a class="cta" href="https://www.rustore.ru/catalog/app/com.budgetnotebook.app">Скачать в RuStore ↗</a>
+<div class="links"><b>Тетрадь бюджета</b><a href="mailto:tetradbudzeta@gmail.com">tetradbudzeta@gmail.com</a><a href="https://tafincevrv-boop.github.io/tetrad-budzeta-privacy/">Политика конфиденциальности</a></div></div></footer>
+</body></html>
