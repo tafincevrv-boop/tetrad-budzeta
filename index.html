@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Тетрадь бюджета — учёт расходов и доходов на Android</title>
-<meta name="description" content="Сколько можно потратить сегодня? Ведите личный бюджет, планируйте платежи и копите на цели без регистрации и подключения банка. Скачать в RuStore.">
+<meta name="description" content="Сколько можно потратить сегодня? Ведите личный бюджет, планируйте платежи и копите на цели без регистрации и подключения банка. Интерфейс для обычных и складных экранов. Скачать в RuStore.">
 <meta name="theme-color" content="#10382f">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -13,7 +13,7 @@
 <body>
 <main><div class="top">
 <header class="wrap"><a class="brand" href="./"><img src="img/icon.png" width="44" height="44" alt="">Тетрадь бюджета</a>
-<nav><a href="#screens">Возможности</a><a href="#demo">Расчёт на день</a><a href="#faq">Вопросы</a></nav>
+<nav><a href="#screens">Возможности</a><a href="#fold">Складные экраны</a><a href="#demo">Расчёт на день</a><a href="#faq">Вопросы</a></nav>
 <a class="small" href="https://www.rustore.ru/catalog/app/com.budgetnotebook.app">RuStore ↗</a></header>
 
 <section class="hero wrap">
@@ -23,6 +23,7 @@
 <p class="lead">Отложите деньги на важные платежи. Тетрадь покажет, сколько остаётся на каждый день до зарплаты.</p>
 <div class="actions"><a class="cta" href="https://www.rustore.ru/catalog/app/com.budgetnotebook.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Скачать в RuStore</a><a href="#demo">Попробовать расчёт ↓</a></div>
 <p class="note">Android 7+　·　Без рекламы и регистрации</p>
+<a class="fold-link" href="#fold">Посмотреть интерфейс на складном экране ↓</a>
 </div>
 <div class="art"><div class="orbit"></div><div class="phone"><img src="img/ui-journal.png" width="1080" height="2137" alt="Журнал расходов в Тетради бюджета. Доступно сегодня 1 239 рублей"></div>
 <span class="star" aria-hidden="true">✦</span><span class="star second" aria-hidden="true">✦</span>
@@ -41,6 +42,54 @@
 <button data-img="bills" aria-pressed="false">Регулярные платежи<span>Соберите даты оплаты аренды, интернета и подписок в одном списке. Включите напоминания.</span></button>
 <button data-img="curve" aria-pressed="false">Итог месяца<span>Посмотрите на графике, как менялась разница между доходами и расходами день за днём.</span></button>
 </div></div>
+</section>
+<section class="fold block" id="fold" aria-labelledby="fold-title">
+  <div class="wrap">
+    <div class="fold-heading">
+      <p class="label">Версия 1.2.0</p>
+      <h2 id="fold-title">Интерфейс для <em>складных экранов</em></h2>
+      <p>На раскрытом экране «Тетрадь бюджета» размещает содержимое в двух колонках. При складывании приложение возвращается к компактному виду и сохраняет введённую сумму.</p>
+      <p class="fold-note">На снимках показана версия 1.2.0 на эмуляторе складного экрана. Нажмите на снимок, чтобы открыть его в полном размере.</p>
+    </div>
+    <div class="fold-grid">
+    <figure>
+      <a class="fold-frame" href="img/fold/journal.png" aria-label="Журнал — открыть скриншот в полном размере">
+        <img src="img/fold/journal.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Журнал на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Журнал</strong><span>Сводка и остатки по счетам слева, операции справа.</span></figcaption>
+    </figure>
+    <figure>
+      <a class="fold-frame" href="img/fold/reports.png" aria-label="Отчёты — открыть скриншот в полном размере">
+        <img src="img/fold/reports.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Отчёты на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Отчёты</strong><span>Диаграмма и расходы по категориям видны одновременно.</span></figcaption>
+    </figure>
+    <figure>
+      <a class="fold-frame" href="img/fold/quick-add.png" aria-label="Быстрая запись — открыть скриншот в полном размере">
+        <img src="img/fold/quick-add.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Быстрая запись на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Быстрая запись</strong><span>Категории слева, калькулятор и кнопка «Сохранить» у нижнего края справа.</span></figcaption>
+    </figure>
+    <figure>
+      <a class="fold-frame" href="img/fold/operation.png" aria-label="Подробный ввод — открыть скриншот в полном размере">
+        <img src="img/fold/operation.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Подробный ввод на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Подробный ввод</strong><span>Сумма и счёт в одной колонке, описание и другие параметры в соседней.</span></figcaption>
+    </figure>
+    <figure>
+      <a class="fold-frame" href="img/fold/settings.png" aria-label="Настройки — открыть скриншот в полном размере">
+        <img src="img/fold/settings.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Настройки на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Настройки</strong><span>Основные параметры и резервные копии в двух колонках.</span></figcaption>
+    </figure>
+    <figure>
+      <a class="fold-frame" href="img/fold/pro.png" aria-label="Pro — открыть скриншот в полном размере">
+        <img src="img/fold/pro.png" width="1520" height="1540" loading="lazy" decoding="async" alt="Pro на раскрытом складном экране">
+      </a>
+      <figcaption><strong>Pro</strong><span>Условия покупки и список возможностей рядом.</span></figcaption>
+    </figure>
+    </div>
+  </div>
 </section>
 <section id="demo"><div class="wrap block calc">
 <div><p class="label">Попробуйте сами</p><h2>Ваш бюджет<br><em>на день</em></h2><p>Передвигайте ползунки, чтобы увидеть, как меняется сумма на день. Все вычисления остаются в браузере.</p>
